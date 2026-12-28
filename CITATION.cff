@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the work and the accompanying verification program using these metadata."
+title: "Prevalent Full Ruelle Entropy for General Anosov Geodesic Flows, Finite-Volume Cusps, Compact Reeb Flows, and the Sharp Logarithmic Scar Curve"
+authors:
+  - given-names: "Qian"
+    family-names: "Peng"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - given-names: "Peiwei"
+    family-names: "Wu"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+version: "1.0.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/zxcipo753/prevalent-full-ruelle-entropy-anosov-flows-cusps-and-scar-curve"
+keywords:
+  - "quantum unique ergodicity"
+  - "semiclassical measures"
+  - "Anosov geodesic flows"
+  - "finite-volume cusps"
+  - "Reeb flows"
+  - "Ruelle inequality"
+  - "logarithmic quasimodes"
+  - "scarring"
