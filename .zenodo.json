@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-28",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng",
   "creators": [
     {
@@ -15,7 +15,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "<p>For prevalent smooth metrics with Anosov geodesic flow on a closed connected manifold, every semiclassical measure of normalized Laplace quasimodes with unit-energy residual o(h/|log h|) attains equality in Ruelle's inequality and is Liouville probability. No curvature sign is required. On complete finite-volume manifolds of pinched negative curvature with bounded curvature derivatives, the prevalent conclusion for vague limits is μ = α m<sub>L</sub>. Every retained mass α ∈ [0,1] occurs in the presence of a cusp. For compact Anosov Reeb flows we prove equidistribution at the same residual scale for the specified scalar microlocally unitary quantizations of the homogeneous Hamiltonian. Prevalence in the contact multiplier is taken separately for each smooth family. For closed manifolds let c bound the limsup of the residual of −h<sup>2</sup>Δ<sub>g</sub> − 1 in units of h/|log h|. On a prevalent closed Anosov surface the exact maximum mass on an oriented periodic orbit of exponent χ is F(c/(2χ)). Here F(b) is the maximal mass in a unit interval of a normalized function on the line with derivative norm at most b, with F(0) = 0 by continuity. Full localization starts at 2πχ. The same curve holds for orbits with equal positive exponents in higher dimension. We also obtain a sharp bound on the absolute entropy deficit on surfaces.</p>",
+  "description": "<p>For prevalent smooth metrics with Anosov geodesic flow on a closed connected manifold, every semiclassical measure of normalized Laplace quasimodes with unit-energy residual o(h/|log h|) is Liouville probability and attains equality in Ruelle's inequality. No curvature sign is required. On such a surface, for residual allowance c in units of h/|log h|, the largest mass on an oriented periodic orbit of exponent χ is F(c/(2χ)). The remaining mass at equality is Liouville. F(b) is the largest mass in a unit interval for a normalized function on the line with derivative norm at most b, with F(0) = 0 by continuity. Full localization starts at 2πχ. The same result holds for equal positive orbit exponents in higher dimension. The absolute entropy deficit has a sharp supremum on surfaces.</p><p>For the complete finite-volume metrics specified in Section 1.1, with pinched negative curvature and bounded curvature derivatives of all orders, the prevalent zero-width conclusion for vague limits is μ = α m<sub>L</sub>. Every fraction occurs for quasimodes at every admissible metric with a cusp. For compact Anosov Reeb flows the zero-width conclusion holds for each fixed smooth scalar quantization family satisfying Section 10.1, with prevalence in the contact multiplier.</p><p>The revised source includes a capped entropy estimate, spectral rigidity at interior equality and prescribed invariant components. The accompanying first-release PDF predates these additions.</p>",
   "keywords": [
     "quantum unique ergodicity",
     "semiclassical measures",

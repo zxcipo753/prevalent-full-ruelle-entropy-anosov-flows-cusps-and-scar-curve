@@ -42,25 +42,26 @@
 \maketitle
 
 \begin{abstract}
-For prevalent smooth metrics with Anosov geodesic flow on a closed connected
-manifold, every semiclassical measure of normalized Laplace quasimodes with
-unit-energy residual \(o(h/|\log h|)\) attains equality in Ruelle's inequality
-and is Liouville probability. No curvature sign is required. On complete
-finite-volume manifolds of pinched negative curvature with bounded curvature
-derivatives, the prevalent conclusion for vague limits is \(\mu=\alpha\mL\).
-Every retained mass \(\alpha\in[0,1]\) occurs in the presence of a cusp.
-For compact Anosov Reeb flows we prove equidistribution at the same residual
-scale for the specified scalar microlocally unitary quantizations of the
-homogeneous Hamiltonian. Prevalence in the contact multiplier is taken
-separately for each smooth family. For closed manifolds let \(c\) bound
-the limsup of the residual of \(-h^2\Delta_g-1\) in units of
-\(h/|\log h|\). On a prevalent closed Anosov surface the exact maximum mass on an
-oriented periodic orbit of exponent \(\chi\) is \(F(c/(2\chi))\).
-Here \(F(b)\) is the maximal mass in a unit interval of a normalized function
-on the line with derivative norm at most \(b\), with \(F(0)=0\) by continuity.
-Full localization starts at \(2\pi\chi\). The same curve holds for orbits
-with equal positive exponents in higher dimension. We also obtain a sharp
-bound on the absolute entropy deficit on surfaces.
+For prevalent smooth metrics with Anosov geodesic flow on a closed
+connected manifold, every semiclassical measure of normalized Laplace
+quasimodes with \(\|(-h^2\Delta_g-1)u_h\|=o(h/|\log h|)\) is Liouville
+probability and attains equality in Ruelle's inequality. No curvature
+sign is required. On such a surface, with residual allowance \(c\) in units
+of \(h/|\log h|\), the largest mass on an oriented periodic orbit of
+exponent \(\chi\) is \(F(c/(2\chi))\). The remaining mass at equality
+is Liouville. Here \(F(b)\) is the largest mass in a unit interval for
+an \(L^2\)-normalized function in \(H^1(\mathbb R)\) with derivative norm at most \(b\),
+with \(F(0)=0\) by continuity. Full localization starts at \(2\pi\chi\).
+The same result holds for equal positive orbit exponents in higher
+dimension. We also determine the sharp absolute entropy deficit on
+surfaces. For the complete finite-volume metrics specified below, with
+pinched negative curvature and bounded
+curvature derivatives of all orders, the prevalent zero-width conclusion
+is \(\mu=\alpha\mL\) for vague limits. Every fraction occurs for
+quasimodes on every such manifold with a cusp. For compact Anosov Reeb
+flows we obtain equidistribution at zero width for each fixed smooth
+family of scalar quantizations satisfying the microlocal hypotheses
+below, with prevalence in the contact multiplier.
 \end{abstract}
 
 \section{Introduction and main theorem}\label{s1}
@@ -74,35 +75,47 @@ a prescribed closed geodesic of a compact hyperbolic surface at every
 positive logarithmic width. Eswarathasan and Nonnenmacher
 \cite[Theorem~1.4 and Proposition~1.5]{EN} obtained positive mass near a
 hyperbolic orbit for surface Hamiltonians and full localization above an
-explicit width. The question between these two regimes is quantitative.
-For a given error in the eigenvalue equation, what is the largest possible
-mass on the orbit?
+explicit width. Eswarathasan and Silberman \cite[Corollary~1.10]{ES}
+used periodic approximation to prescribe an invariant component on
+compact hyperbolic manifolds. How much mass can a given error in the
+eigenvalue equation place on the orbit, and what happens to the rest
+of the wave at equality?
 
-Entropy gives a way to compare these regimes. Positive entropy and
-quantitative lower bounds for eigenfunctions on Anosov manifolds were
-developed in \cite{A,AN,AKN}. On surfaces, see also the half bound in
-nonpositive curvature \cite{Riv} and the full-support results of
-\cite{DJ,DJN}. Equality in the upper bound of Ruelle \cite{Ru} is especially
-rigid. For a transitive Anosov flow preserving smooth volume, the geometric
-potential then identifies the measure \cite{BR,LY}. The problem is to
-reach this equality for every sequence at a given metric, and to quantify
-its failure as the residual increases.
+Entropy provides a second way of measuring concentration. For Anosov
+manifolds, positive entropy and quantitative lower bounds go back to
+\cite{A,AN,AKN}. On surfaces see Rivi\`ere's half bound for Anosov
+geodesic flows \cite[Theorem~1.2]{Riv}, the full-support theorems
+\cite{DJ,DJN} and, in constant negative curvature, the improvement
+over half announced by Cohen and Dyatlov \cite{CD}. For a bound with
+logarithmic spectral support see \cite{Esw}. Equality in the upper
+bound of Ruelle \cite{Ru} identifies the measure for a transitive
+Anosov flow preserving smooth volume \cite{BR,LY}. We estimate the
+shortfall from equality on the ergodic components of a limit.
 
-\paragraph{Relation to the negative-curvature case.}
-Our companion paper \cite{PW} treats prevalent strictly negatively curved
-metrics on closed manifolds. It gives full entropy at zero logarithmic
-width and a sufficient positive width for a five-eighths bound. We use its
-idea of averaging the phases of geodesic segments by varying the metric.
-There are four extensions here. First, on closed manifolds an estimate
-for Jacobi fields on whole subintervals allows zero and positive sectional
-curvature wherever the flow remains Anosov. Second, in finite volume we
-sum the different windings of a cusp excursion and identify precisely the
-mass that stays in compact sets. Third, mixed position and momentum
-coordinates give a version for quantized compact Anosov Reeb flows.
-Fourth, a bound at complex coupling yields the entire periodic-mass curve
-on surfaces. The full-localization endpoint for strictly negatively curved
-surfaces is also discussed in \cite{WP}. Both companion works are cited
-for comparison. We give the proofs needed here independently.
+\paragraph{Relation to the companion papers.}
+For strictly negatively curved closed manifolds, the first release
+of \cite{PW} proves
+prevalent full entropy at zero logarithmic width by varying the phases
+of geodesic segments. It also gives a sufficient width for a
+five-eighths bound and constructs scars in hard spectral windows.
+The subinterval comparison for Jacobi fields in \cite{Half} is useful
+even without a curvature sign. Here we combine it with high moments
+and an average over the initial propagation time. The width constraint
+is a norm bound, allowing spectral tails. For strictly negative
+curvature, \cite[Theorem~A]{WP} already gives the cost of full
+localization on a surface orbit. Our question includes all intermediate
+masses and the equality cases.
+
+The companion cusp paper \cite[Theorem~1]{Cusp} gives half entropy
+at fixed metrics and prevalent full entropy for the normalized surviving
+part under end hypotheses allowing curvature to approach zero. That
+full-entropy conclusion overlaps part B below, including the use of
+perturbations in a compact core. In the pinched class the identification
+of the probability then follows by the rigidity argument of
+Section~\ref{s5.3}. We give a direct proof and construct all fractions
+even at a prescribed metric. Part C treats a contact Hamiltonian with mixed
+endpoint data. We prove the estimates used here independently of these
+companion results.
 
 \subsection{Normalization and prevalence}\label{s1.1}
 
@@ -132,7 +145,23 @@ unstable volume, since the change in \(J_t\) is a bounded coboundary.
 For subprobabilities extend both quantities homogeneously, with value
 zero at the zero measure. Write \(\mL\) for normalized Liouville measure
 and \(D_\gamma\) for \(D_\nu\) with \(\nu\) the uniform probability on an
-oriented periodic orbit \(\gamma\).
+oriented periodic orbit \(\gamma\), denoted by \(m_\gamma\).
+In the closed case let \(\nu_x\) denote the ergodic component at \(x\)
+for the \emph{time-one map}. Write
+\[
+ d_\nu(x)=\int J_1\,d\nu_x-h_{\nu_x}(G^1),\qquad
+ \Delta_D(\nu)=\int\min\{D,d_\nu(x)\}\,d\nu(x) \quad (D>0).
+\]
+By Ruelle's inequality and the ergodic decomposition formula for
+entropy, \(d_\nu\ge0\) almost everywhere and
+\(\int d_\nu\,d\nu=\Delta(\nu)\).
+For flow-invariant \(\nu\), translating a time-one component by
+\(G^s\) preserves its entropy and its integral of \(J_1\), the latter
+by the cocycle identity. Averaging such a component over \(0\le s\le1\)
+therefore preserves both numbers and gives a flow-invariant probability.
+In particular \(d_\nu\le D_*\) for the maximum in part A below.
+For a flow-ergodic \(\nu\) the averaged components all equal \(\nu\)
+almost surely by extremality.
 
 We use compactly supported probes \cite{HSY}. A Borel exception
 \(\mathcal E\) is Haar-null here if one compactly supported probability
@@ -175,7 +204,11 @@ In the open set of smooth metrics with Anosov geodesic flow, at \(c=0\)
 every limit equals \(\mL\). In particular \(h_\mu=D_\mu\) and quantum
 unique ergodicity holds. For \(0\le c<\infty\), put
 \(D_*=\max_{\nu\ \mathrm{invariant}}D_\nu\), over invariant probabilities.
-Then
+For every \(D>0\),
+\[
+ \Delta_D(\mu)\le D F\left(\frac{nc}{2D}\right).
+\]
+In particular
 \begin{equation}\label{e1}
  0\le\Delta(\mu)\le D_* F\left(\frac{nc}{2D_*}\right)\le\frac{nc}{2}.
 \end{equation}
@@ -183,18 +216,23 @@ For every oriented periodic orbit \(\gamma\),
 \begin{equation}\label{e2}
  \mu(\gamma)\le F\left(\frac{nc}{2D_\gamma}\right).
 \end{equation}
+At equality in \eqref{e2} the entire measure is
+\[
+ \mu=\mu(\gamma)m_\gamma+(1-\mu(\gamma))\mL .
+\]
 
+\smallskip
 \noindent\textup{\textbf{B. Finite-volume cusps.}}
-For the complete pinched metrics specified above, at \(c=0\) every vague
-limit is
+For the noncompact complete finite-volume pinched metrics of
+Section~\ref{s1.1}, at \(c=0\) every vague limit is
 \begin{equation}\label{e3}
  \mu=\alpha\mL,\qquad 0\le\alpha\le1 .
 \end{equation}
 Every nonzero retained part, normalized, has full entropy and is Liouville.
-Tight sequences satisfy quantum unique ergodicity. This includes
-eigenfunctions if present. With a cusp, every \(\alpha\in[0,1]\) is
-realized by quasimodes. A perturbation law supported in a fixed compact
-core with a collar suffices.
+Tight sequences equidistribute, including tight sequences of eigenfunctions.
+A perturbation law supported in a fixed compact core with a collar suffices.
+For every admissible metric with a cusp, even in the exceptional set,
+each measure in \eqref{e3} occurs for quasimodes at \(c=0\).
 
 \smallskip
 \noindent\textup{\textbf{C. Compact Reeb flows.}}
@@ -209,10 +247,13 @@ The exception may depend on the quantization family.
 
 \smallskip
 \noindent\textup{\textbf{D. Sharp logarithmic scars.}}
-In A, when \(d=2\), \eqref{e2} is the exact supremum at each allowed width,
-attained by a realizing sequence. The supremum of the absolute entropy
-deficit is \(D_*F(c/(2D_*))\). In any dimension the orbit bound is sharp
-when the positive Lyapunov exponents of that orbit are all equal.
+In A, for \(d=2\), the bound \eqref{e2} is attained on each orbit at each allowance
+\(c\ge0\), and the supremum of the absolute entropy deficit is
+\(D_*F(c/(2D_*))\). In any dimension the orbit bound is attained
+when the positive exponents on the orbit are equal.
+For \(0<c<2\pi D_\gamma/n\), saturation of \eqref{e2} also fixes
+the limiting spectral law of \(\ell(H-1)/(2h)\) along the sequence
+giving the limit, as described in Section~\ref{s6.4}.
 \end{theorem}
 
 In A and B the same exceptional tests also work for the conformal law
@@ -231,19 +272,37 @@ bound involves the mean positive exponent \(D_\gamma/n\), and the
 construction uses the largest one. Section~\ref{s8.3} gives bounds when
 they differ.
 
-\paragraph{Outline of the proof.}
-Sections~\ref{s2}--\ref{s4} estimate the propagator after adding a scalar
-gain along each ray. Varying the metric separates phases unless the rays
-track one another. In the closed case, counting such tuples at high moments
-and averaging the initial time reduce the exponent in the squared norm
-to \(d-1\). In a cusp one needs a weighted count even at the second moment.
-Section~\ref{s5} chooses the gain by entropy coding and proves the
-classification of retained mass. Section~\ref{s6} turns the complex
-gain estimate into a one-dimensional extremal problem. Sections~\ref{s7}
-and~\ref{s8} compare widths and prove sharpness by selecting a single
-spectral center. Section~\ref{s9} constructs the escaping and tight
-sequences. Section~\ref{s10} replaces geodesic endpoints by mixed
-canonical coordinates for Reeb flows.
+\paragraph{How the interval arises.}
+A scalar gain rewards a trajectory according to the information in
+its orbit name. The sign and size of the reward matter. We can spend
+at most \(D\) per unit time and recover the entropy deficit up to that
+cap on each component. This charges a scar and any entropy loss in the
+remaining mass in the same inequality.
+
+In Sections~\ref{s2}--\ref{s4} each covered block of a geodesic is
+described by a block on another geodesic. Reading the tuple in both
+orders ensures that one description is always available. This gives
+high moments at the cost of a sum of squares. Averaging the starting
+time saves one power of frequency in the squared kernel bound, leaving
+the exponent \(n=d-1\). In a cusp, the half determinant of a long
+excursion pays for its possible windings before the entropy estimate
+of Section~\ref{s5}.
+
+The exponent \(n\) becomes a length in Section~\ref{s6}. Keeping
+the coupling complex gives an entire resolvent of exponential type
+\(n\). Its inverse Laplace transform vanishes past \(n\), so the
+associated contraction semigroup acts by translation on an interval.
+Rescaling by the cap gives length \(n/D\). In the opposite direction,
+a wave packet tracks a periodic orbit for a rescaled interval of length
+\(1/\Lambda\), where \(\Lambda\) is the largest exponent. When the
+lengths agree, a strict supporting line selects a single spectral center
+from a Plancherel average (Sections~\ref{s7}--\ref{s8}).
+Even at a prescribed closed Anosov metric one can choose a center
+by maximizing a Poisson integral. This gives a lower bound on
+periodic mass linear in the width near zero. Periodic approximation
+then yields the prescribed components of Theorem~\ref{components}.
+Sections~\ref{s9} and~\ref{s10} give the cusp constructions and
+the mixed-coordinate proof for Reeb flows.
 
 \section{Geometry of two fixed endpoints}\label{s2}
 
@@ -252,8 +311,9 @@ An estimate on the inverse endpoint map over an entire segment replaces a
 pointwise convexity argument. We first isolate the estimate used in all
 subsequent transport equations.
 
-On closed Anosov manifolds we use the no-conjugate-points theorem of Klingenberg \cite{Kli}, in
-the form discussed in \cite{Pat}. The exponential on the simply connected cover is a
+On closed Anosov manifolds we use Klingenberg's no-conjugate-points
+theorem \cite{Kli}, with the proof of Anosov \cite{Ano} (see also
+\cite{Pat}). The exponential on the simply connected cover is a
 diffeomorphism (the exponential on a complete manifold without conjugate points is a covering).
 In B this follows by Cartan--Hadamard. Thus each lifted endpoint pair determines one segment.
 All estimates below hold on compact families inside the indicated classes. In B, geometry in
@@ -591,17 +651,23 @@ comparison arcs meeting that larger set are relevant.
 
 On blocks of arclength \(b_j=c_1 j^{1/3}\), with \(c_1\) small, the flow derivative bound \(C
 e^{C|t|}\) makes the tracking error \(o(1)\). Rounding the other ray parameter to a sufficiently
-fine \emph{fixed} mesh adds only the mesh size, by unit speed. Include the index of the other
-ray, sign, rounded parameter, block counts and last lengths in a record. There are \(e^{o(j)}\)
-records.
+fine fixed mesh adds at most one mesh interval to the position
+error, by unit speed on that same geodesic. Record the comparison
+ray, sign and rounded parameter for every block. Record the number
+of blocks on each ray and round its last length on the same fixed
+mesh. Use deterministic tie breaking throughout. There are
+\(O_{p,K}(1+j/b_j)\) entries with \(O_{p,K}(1+j)\) choices each,
+hence \(e^{o(j)}\) records. The exact last length is never recorded.
 
 For each ray encode its path by blocks between rounded endpoints in a fixed fine spatial net,
 with the relative path homotopy class of the block joined to these rounded endpoints by short
 segments. Use the actual fixed endpoints at the two extremes. This list determines the lift.
 Given the record and the indicated comparison lift, the block code has at most a fixed number of
 possibilities. Indeed its two rounded endpoints have boundedly many choices and paths tracking
-the same segment with the same rounded endpoints are homotopic by short joins, extending a
-shorter last block constantly. All mesh sizes are much smaller than the injectivity radius.
+the same segment with the same rounded endpoints are homotopic by short
+joins. Extend a shorter last block constantly over the mismatch of at
+most one mesh interval. Both the rounding errors and the tracking error
+then fit inside the injectivity radius.
 
 \begin{lemma}[Covered tuples]\label{covered}
 For arbitrary nonnegative weights \(a_\gamma\),
@@ -641,7 +707,8 @@ up to some large depth (a larger compact plateau can always be used). Define
 \[
  P_\gamma=\exp\left(-\tfrac12\int_{\text{whole unit ray}}\beta\,q\,ds\right).
 \]
-Here \(\beta\) is a base function.
+Here \(\beta\) is a base function. The following count uses the
+exhausting nets. The fixed-core version is proved separately below.
 
 \begin{lemma}[Weighted degree]\label{degree}
 For compact endpoints,
@@ -843,29 +910,30 @@ the data for this step can be chosen independently of \(K\).
 
 \subsection{Closed metrics}\label{s5.1}
 
-\begin{proposition}[Entropy and orbit tests]\label{entropytests}
-Fix an invariant probability \(\nu\). There are test symbols \(B\), with errors tending to zero,
-satisfying \eqref{e16} and
+\begin{proposition}[Capped entropy tests]\label{entropytests}
+For any flow-invariant probability \(\nu\) and \(D>0\), there are
+test symbols satisfying \eqref{e16}, with errors tending to zero, such
+that
 \begin{equation}\label{e17}
- -o(1)\le B\le D_*+o(1),\qquad
-                      \int B\,d\nu\ge\Delta(\nu)-o(1).
+ -o(1)\le B\le D+o(1),\qquad
+ B|_X\longrightarrow\min\{D,d_\nu\}\quad\text{in }L^2(\nu).
 \end{equation}
-For the orbit test we can instead impose \(B\le D_\gamma+o(1)\), with \(B\ge D_\gamma-o(1)\) on
-\(\gamma\). These statements concern limits in the \emph{choice of tests}. The \(h\) limit
-always comes first.
+The limit here is in the choice of tests. For each test the semiclassical
+limit comes first.
 \end{proposition}
 \begin{proof}
 Fix a small track radius much less than the injectivity radius. Use integer \(T\) large. On the
 unit bundle use a finite partition of unity \(a_i\) with each support tracking a single
 reference path for \(0\le s\le T\), within that radius also at speeds \(|\rho-1|\le2w\), and put
-\(J_i=\inf J_{\rho T}\) on that support and band. Choose weights \(p_i>0\) with \(\sum p_i\le1\).
-We call the ordered list of labels of a trajectory its name and
-assign it the product of its label weights. Define
+\(J_i=\inf J_{\rho T}\) on that support and band, or use a lower
+bound for this infimum. Assign probabilities \(p_i>0\) of total at
+most one. On the band set
 \[
- B_0=T^{-1}\sum_i a_i(J_i+\log p_i)
+ B_0=\min\left\{D,T^{-1}\sum_i a_i(J_i+\log p_i)\right\}.
 \]
-on the band. Extend by a radial cutoff. For every offset \(0\le v<T\) use complete \(T\)-blocks
-starting at \(u+v+kT\) in the propagation interval. Jensen gives \(e^{TB_0}\le\sum a_i
+Extend by a radial cutoff. At offset \(0\le v<T\) use complete
+\(T\)-blocks starting at \(u+v+kT\) in the propagation interval.
+Jensen gives \(e^{TB_0}\le\sum a_i
 e^{J_i}p_i\). Upon multiplying and expanding, \(W^2\) cancels the determinants by \eqref{e4} and
 additivity, up to a constant for the uncovered pieces of length \(O(T+u_+)\). A fixed name
 permits boundedly many lifts. At the first block the reference start lift is in a bounded ball
@@ -879,12 +947,44 @@ number of blocks at each offset is independent of \(u\). Averaging over offsets 
 Jensen to the exponential converts the sampled sum into the continuous integral \(I\), with an
 \(O(T\|B_0\|_\infty)\) boundary cost. Summing the weights of names gives \eqref{e16}.
 
-Here are details ensuring nonnegativity up to a vanishing error. Choose a finite
-\(\nu\)-continuity partition so fine that the tracks through one unit are close and the
-oscillation of \(J_1\) on each closure is \(<\varepsilon\). Its length \(T\) names have
-probabilities \(v_i\) with \(H(v)\le T(h_\nu+\varepsilon)\) for large \(T\). Closures of name
-interiors have oscillation at most \(\varepsilon T\) for \(J_T\). Take \(w\) small at fixed
-\(T\) to allow another \(\varepsilon T\) and small track slack.
+\emph{A common choice of probabilities.}
+Choose a finite \(\nu\)-continuity partition \(\mathcal P\) fine
+enough for the unit tracks, with oscillation of \(J_1\) on each
+closure at most \(\varepsilon\), and entropy rate at least
+\(h_\nu-\varepsilon\). For the last requirement one can refine by
+a sufficiently fine continuity partition from a nested sequence
+generating the Borel sets. A length \(T\) name records the letters
+of \(G^j x\), \(0\le j<T\). On each nonempty name take \(J_i\)
+on the full closure. Thus \(0\le J_T(x)-J_i\le2\varepsilon T\)
+on that name, by additivity and by taking \(w\) small at fixed \(T\).
+
+We describe a finite-memory choice that also explains the coding in
+Section~\ref{s5.2}. Choose a memory length \(m\) and strictly positive
+conditional probabilities \(p\) for the next letter given the previous
+\(m\), so that the mean negative log probability is at most
+\(h_\nu+\varepsilon\). Use the conditional law under \(\nu\), with
+small positive smoothing, after letting the conditional entropy
+decrease to the partition entropy rate. Write \(g(x)\) for this
+negative log probability at time zero and \(\bar g(x)=\int g\,d\nu_x\).
+By the log-sum inequality on each component,
+\[
+ \bar g(x)\ge h_{\nu_x}(G^1,\mathcal P),\qquad
+ \int |\bar g(x)-h_{\nu_x}(G^1)|\,d\nu(x)\le3\varepsilon .
+\]
+Indeed the integral of the partition entropy rates equals the rate
+under \(\nu\), and each rate is bounded by its full entropy.
+Give a name probability \(v_i\) by taking the first \(m\) letters
+uniformly and multiplying the successive transition probabilities.
+For the actual name \(i_T(x)\), Birkhoff's theorem for the bounded
+functions \(g,J_1\) gives
+\[
+ T^{-1}(J_T(x)+\log v_{i_T(x)})
+ \longrightarrow \int J_1\,d\nu_x-\bar g(x)
+ \quad\text{in }L^1(\nu).
+\]
+Hence clipping \(T^{-1}(J_i+\log v_i)\) to \([0,D]\) approximates
+\(\min\{D,d_\nu\}\) in \(L^1\) to \(O(\varepsilon)+o_T(1)\).
+There is no ergodicity assumption on \(G^1\).
 
 Use a supplementary cover by Bowen balls through \(T\) whose corresponding infima obey
 \[
@@ -903,36 +1003,23 @@ and a bounded radial thickness. Integrate over the initial ball. The enlarged co
 have oscillation \(O(\varepsilon T)\) by choosing the separation scale first. This proves the
 supplementary estimate.
 
-Keep ordinary names only if \(v_i\ge e^{-J_i}\), using infima on their full closures. Give these
-labels weights \(v_i/2\) and the supplementary labels weights proportional to \(e^{-J_i}\) with
-total \(1/2\). The latter can be computed on the original covering balls. The resulting weights
-give \(B_0\ge-O(\varepsilon)-O_\varepsilon(1/T)\). Choose compact cores of the kept interiors
-missing arbitrarily small total kept mass, remove those cores from supplementary opens, and take
-a smooth subordinate partition. On kept cores the original quantities \(J_i+\log v_i\) lose
-just \(\log 2\). Discarded labels had nonpositive value of this expression.
+Keep names with \(v_i\ge e^{-J_i}\), giving them probabilities
+\(v_i/2\). Give the supplementary labels weights
+\(e^{-J_i}/(2\max\{1,Z_T\})\), where \(Z_T\) is the sum of
+\(e^{-J_i}\) on the original covering balls. Their total is at
+most \(1/2\), and their common score
+\(-T^{-1}\log(2\max\{1,Z_T\})\) tends to zero with the errors
+above.
 
-More explicitly, the signed sum before discarding is
-\[
- \sum_{i:v_i>0} v_i(J_i+\log v_i)
- \ge \int J_T\,d\nu-2\varepsilon T-H(v)
- \ge T(D_\nu-h_\nu-3\varepsilon).
-\]
-Discarding can only increase this sum. After division by \(T\) the loss
-on the kept cores is at most \((\log 2)/T\). On the complement we use the
-uniform lower bound for \(B_0\), taking the missed core mass to zero
-at fixed \(T\). It follows that
-\(\int B_0\,d\nu\ge D_\nu-h_\nu-O(\varepsilon)-o_T(1)\). Null boundaries ensure
-that the cores exhaust the desired masses. Also \(\limsup_T T^{-1}\sup J_T\le D_*\), by time
-averaging the continuous instantaneous expansion along maximizing segments and extracting an
-invariant probability. This yields \eqref{e17}.
-
-For the orbit variant run the construction with \(\nu\) the orbit probability, for which entropy
-is zero, and cap the gain pointwise at \(D_\gamma+O(\varepsilon)\) in \(B_0\). On the orbit
-\(J_T/T=D_\gamma+O_\gamma(1/T)\), so the cap costs \(o(1)\) there. A convenient way to obtain
-the stated uniform lower bound on the orbit is to average the resulting symbol over one period
-of the flow at the actual speed (use the Hamilton flow for a fixed period of time). This changes
-\(I\) by a bounded endpoint term, leaves the cap intact and makes the value constant on the unit
-orbit. Smooth approximation and compact radial extension finish the construction.
+Use kept interiors and the supplementary opens with compact cores of
+the kept interiors removed, and take a smooth subordinate partition.
+On each core the clipped value loses at most \((\log 2)/T\).
+On discarded interiors only supplementary labels contribute.
+Null boundaries let the cores miss arbitrarily little kept mass
+at fixed \(T\). Thus \(B_0\) has the desired lower bound and
+approximates the clipped deficit in \(L^1\), hence in \(L^2\)
+by boundedness. Uniform smooth approximation and then approximation
+from the test list preserve these estimates and \eqref{e16}.
 \end{proof}
 
 \subsection{Cusp metrics}\label{s5.2}
@@ -1088,7 +1175,8 @@ has compact support, the result is \(\alpha\Delta(\nu)\le0\), with no charge for
 
 \paragraph{Rigidity of the retained probability.}
 In B we use the variational principle and the characterization of Liouville
-measure in Paulin--Pollicott--Schapira \cite[Chs.~6 and~7]{PPS}. The bounded H\"older geometric
+measure in Paulin--Pollicott--Schapira
+\cite[Theorems~6.1, 7.1 and~7.2]{PPS}. The bounded H\"older geometric
 potential is minus the Sasaki unstable rate, cohomologous to \(-q\) by a bounded change of
 volume. Its critical exponent is at most zero.
 
@@ -1099,9 +1187,12 @@ Indeed at common arclength the angular variation at radius \(s\) is \(O(e^{-\kap
 position and direction by \eqref{e4} and the short-radius bounds, and the radial discrepancy
 costs bounded time. Integrate the H\"older estimate and allow the bounded volume coboundary. The
 sum of the weights in any unit annulus is therefore bounded by the integral of inverse polar
-density in a fixed enlargement, uniformly bounded in polar coordinates. The group is
-nonelementary, the flow conservative by finite volume, and the potential bounded. The cited results give pressure zero and unique maximizing
-probability \(\mL\). In particular, for \(\alpha>0\) we have
+density in a fixed enlargement, uniformly bounded in polar coordinates.
+The group is nonelementary, and finite volume gives conservativity.
+Theorem~7.2 thus makes Liouville measure proportional to the Gibbs
+measure, with pressure zero. This Gibbs measure is finite and the
+negative part of the potential is bounded. Theorem~6.1 gives uniqueness
+of the equilibrium probability. In particular, for \(\alpha>0\) we have
 \[
  0\le h_\nu-D_\nu
     = h_\nu+\int(-q)\,d\nu \le P(-q)=0 .
@@ -1110,10 +1201,14 @@ The first inequality is the interpolated gain bound. Uniqueness gives
 \(\nu=\mL\), proving \eqref{e3}. For \(\alpha=0\) the conclusion holds
 by definition.
 
-In A one uses the compact Ruelle inequality \cite{Ru} and Bowen--Ruelle uniqueness \cite{BR} for
-a transitive Anosov flow with smooth invariant volume and geometric potential. Transitivity
-follows, for example, from full nonwandering set, spectral decomposition and connectedness. Thus
-zero deficit implies \(\mL\) also in A.
+In A, full nonwandering set, spectral decomposition and connectedness
+give transitivity. The smooth invariant probability attains Ruelle
+equality by the entropy formula \cite{LY}. The geometric potential
+computed in a smooth ambient metric is H\"older, and integrating it
+against a flow-invariant probability gives \(-D_\nu\). Thus the
+compact Ruelle inequality \cite{Ru} and Bowen--Ruelle uniqueness
+for the flow \cite[Theorem~3.3]{BR} identify every zero-deficit
+probability with \(\mL\).
 
 \section{From gain to a one-dimensional sharp inequality}\label{s6}
 
@@ -1122,9 +1217,9 @@ exponential bound at \emph{every complex coupling} instead of taking only its fi
 
 \subsection{A limit evolution}\label{s6.1}
 
-Choose successively the tests of Section~\ref{s5.1} for the given \(\mu\), or for a specified
-\(\gamma\). Write \(D=D_*\) or \(D=D_\gamma\), respectively. For fixed test put
-\(X_h=\ell(H-1)/(2h)\). For \(s\ge0,\ z\in\mathbb C\) the scaled evolution is
+Fix \(D>0\) and take successive tests of Proposition~\ref{entropytests}
+for \(\nu=\mu\). For fixed test put \(X_h=\ell(H-1)/(2h)\).
+For \(s\ge0,\ z\in\mathbb C\) the scaled evolution is
 \[
  e^{s(-iX_h+zB_h)}=V_{2z/\ell}(s\ell).
 \]
@@ -1144,10 +1239,13 @@ and sharp G\aa{}rding.
 
 Pass diagonally along the realizing sequence, increasing the test index sufficiently slowly that
 the estimates hold for every fixed \(M,K,|z|\) in the limit, \(B_h\) is between \(-o(1)\) and
-\(D+o(1)\) in operator order, and its expectation on \(u_h\) has lower limit at least
-\(\Delta(\mu)\) or \(D_\gamma\mu(\gamma)\). The latter follows from \eqref{e17}, respectively
-the uniform orbit bounds and nonnegativity up to \(o(1)\). This uses only fixed-test convergence
-at each stage.
+\(D+o(1)\) in operator order, and
+\[
+ \langle B_h u_h,u_h\rangle\longrightarrow\Delta_D(\mu),\qquad
+ \|B_h u_h\|^2\longrightarrow\int \min\{D,d_\mu\}^2\,d\mu.
+\]
+Both limits use only fixed-test convergence, ordinary composition
+for the square and \eqref{e17}.
 
 For precision we describe one Hilbert-space passage. Use a free ultrafilter on that sequence and
 the Hilbert ultraproduct of the state spaces (bounded sequences modulo sequences with norm
@@ -1159,7 +1257,13 @@ is \(e^{-isX}\) for a self-adjoint \(X\).
 
 Compress the bounded ultraproduct of \(B_h\) to \(\mathcal H\), calling it \(A\). Thus \(0\le
 A\le D\), and \(u=[u_h]\) has norm one, \(\|Xu\|\le c/2\) by spectral truncation or the
-difference quotient bound, and the required lower expectation.
+difference quotients, and
+\[
+ \langle Au,u\rangle=\Delta_D(\mu),\qquad
+ \|Au\|^2\le\int\min\{D,d_\mu\}^2\,d\mu.
+\]
+The inequality allows loss under compression. We never assume that
+\(B_h\) preserves a spectral cutoff.
 
 For fixed \(z,s\), the perturbed evolution preserves \(\mathcal H\) in the limit. Indeed for
 bounded spectral inputs, \((-iX_h+zB_h)\) commutes with its evolution on its domain and the
@@ -1209,23 +1313,38 @@ supported in \(r>n+\delta\), and move the vertical line to \(\Re z=R\). Integrat
 the test gives rapid decay on the line with a polynomial in \(1+R\) times \(e^{-(n+\delta)R}\).
 Let \(R\to\infty\) and use strong continuity. This is the needed support implication.
 
-By strong continuity \(S(n)=0\) as well. The support bound allows us
-to compare the resolvent with a shift on an interval of precisely this length.
-
-Let \(K_{\eta,D,n}\) on \(L^2[0,n]\) have kernel \(\tfrac12 e^{-\eta|r-r'|/D}\). Then
-\(\Re C\le\|K_{\eta,D,n}\| I\).
-Indeed take \(\delta=n/N,\ S_\delta=S(\delta)\), and \(Q=(I-S_\delta^* S_\delta)^{1/2}\). The
-map
-\(x\mapsto(QS_\delta^k x)_{0\le k<N}\)
-is an isometry by telescoping and \(S_\delta^N=0\), intertwining \(S_\delta\) with the truncated
-left shift. In the real part of the left Riemann sum for \(C=\int_0^n e^{-\eta r/D}S(r)\,dr\)
-the shift matrix has diagonal \(\delta\) and off-diagonal entries \(\delta e^{-\eta
-|k-k'|\delta/D}/2\). Its norm tends to the stated kernel norm by piecewise constant
-approximation (the extra diagonal is \(\delta/2\)). Strong convergence of the Riemann sums
-proves the inequality.
-
-Finally \(\Re C=\eta A^{1/2}(\eta^2+X^2)^{-1}A^{1/2}\) on \(\mathcal K\), with zero extension.
+By strong continuity \(S(n)=0\). We realize \(S\) as a left
+translation with zero extension. On \(\dom L\) use the positive
+semidefinite form
+\[
+ [v,w]=\langle Lv,w\rangle+\langle v,Lw\rangle .
+\]
+Let \(Q\) be the quotient map into its completed defect space
+\(\mathcal D\). For \(v\in\dom L\) put \((Jv)(r)=QS(r)v\).
+This function is continuous since \(Q\) is graph-norm bounded.
+Integration of
+\(-\partial_r\|S(r)v\|^2=\|QS(r)v\|^2\)
+extends \(J\) to an isometry of \(\mathcal K\) into
+\(L^2([0,n];\mathcal D)\), intertwining \(S(t)\) with
+\(g(r)\mapsto g(r+t)\) for \(t\ge0\).
 Consequently
+\[
+ JCv=VJv,\qquad (Vg)(r)=\int_r^n e^{-\eta(s-r)/D}g(s)\,ds .
+\]
+The real part of \(V\) acts in each scalar coordinate by the
+operator \(K_{\eta,D,n}\) with kernel
+\(\tfrac12 e^{-\eta|r-s|/D}\). In particular
+\(\Re C\le\|K_{\eta,D,n}\| I\).
+
+Finally \(\Re C=\eta A^{1/2}(\eta^2+X^2)^{-1}A^{1/2}\) with zero
+extension. If \(A^{1/2}u\ne0\), put \(x=A^{1/2}u/\|A^{1/2}u\|\).
+Cauchy--Schwarz, inserting the factors \((\eta^2+X^2)^{\pm1/2}\)
+in \(\langle u,A^{1/2}x\rangle\), gives
+\[
+ \langle Au,u\rangle
+ \le \frac{\eta^2+\|Xu\|^2}{\eta}\langle(\Re C)x,x\rangle .
+\]
+Thus in all cases
 \[
  \langle Au,u\rangle\le
  \frac{\eta^2+\|Xu\|^2}{\eta}\|K_{\eta,D,n}\|
@@ -1273,10 +1392,116 @@ Rescaling an interval of length \(n/D\) multiplies the derivative budget by \(n/
 \(0<b<\pi\), choose \(k\) with \(b_k=b\)
 and use \(\eta=aD/n\) in the bound of Lemma~\ref{compression}.
 The limiting cases follow from the zero limit and the trivial cap.
-Taking \(D=D_*\) or \(D=D_\gamma\) and using \(\|Xu\|\le c/2\)
-now gives \eqref{e1} or \eqref{e2}, respectively. In the orbit case the factor
-\(D_\gamma\) in the lower expectation cancels. Section~\ref{s5.3}
-proves A at zero width.
+Lemma~\ref{compression} and Section~\ref{s6.1} now give
+\(\Delta_D(\mu)\le D F(nc/(2D))\).
+Take \(D=D_*\) for \eqref{e1}. For \(D=D_\gamma\), the time-one
+components on \(\gamma\) all have zero entropy and integrate
+\(J_1\) to \(D_\gamma\), by uniform convergence of \(J_T/T\)
+on the orbit. For \(m=\mu(\gamma)<1\), write
+\(\mu=m m_\gamma+(1-m)\nu\). We obtain the stronger inequality
+\[
+ D_\gamma m+(1-m)\Delta_{D_\gamma}(\nu)
+ \le D_\gamma F\left(\frac{nc}{2D_\gamma}\right).
+\]
+The same bound with the second term zero holds for \(m=1\).
+This proves \eqref{e2}. Equality forces \(\nu=\mL\) if \(m<1\),
+since vanishing of a positive cap implies zero deficit.
+More quantitatively,
+\[
+ (1-m)\Delta(\nu)
+ \le D_*\left(F\left(\frac{nc}{2D_\gamma}\right)-m\right)
+\]
+by \(d_\nu\le D_*\). Section~\ref{s5.3} gives A at zero width.
+
+\subsection{Rigidity at an interior point of the curve}\label{s6.4}
+
+Suppose \(0<b=nc/(2D)<\pi\) and \(\Delta_D(\mu)=D F(b)\).
+Put \(l=n/D\), and let \(f\) be the positive normalized profile
+of \eqref{e19} rescaled to the centered interval of length \(l\),
+so \(\|f'\|=c/2\). We claim that
+\[
+ \mu\{0<d_\mu<D\}=0,\qquad
+ \omega_h\ \Longrightarrow\ |\widehat f(\xi)|^2\,d\xi.
+\]
+Here \(\omega_h(E)=\langle \ind_E(X_h)u_h,u_h\rangle\) for Borel
+\(E\), convergence is weak along the subsequence giving \(\mu\),
+and \(\widehat f(\xi)=(2\pi)^{-1/2}\int e^{-it\xi}f(t)\,dt\). This applies in particular
+at equality in \eqref{e2} with \(D=D_\gamma\).
+
+\emph{The translation space at equality.}
+Take \(k\) with \(b_k=b\) and \(\eta=a/l\) as above.
+All inequalities in Lemma~\ref{compression} are equalities.
+In particular \(\|Xu\|=c/2\) and \(Jx\) maximizes the quadratic
+form of \(\Re V\). Its scalar top eigenspace is simple by the
+positive kernel and the profile calculation. Hence
+\[
+ (Jx)(r)=\varphi(r)e,\qquad
+ \varphi(r)=C_0\cos(k(r/n-1/2))
+\]
+for a unit vector \(e\in\mathcal D\) and the normalization \(C_0>0\).
+The closed range of \(J\) contains all of \(L^2[0,n]e\).
+Indeed it contains the left translates of \(\varphi e\).
+If \(w\) is orthogonal to the scalar translates then
+\(\int_0^t w(r)\varphi(n-t+r)\,dr=0\) for \(0\le t\le n\).
+Differentiate and use \(\varphi(n)>0\) to obtain
+\(|w(t)|\le C\int_0^t|w(r)|\,dr\) almost everywhere, hence \(w=0\).
+
+Identify this copy of \(L^2[0,n]\) with a subspace \(W\) of
+\(\mathcal K\) via \(J\). For \(g\in C_c^\infty(0,n)\) set
+\(y=(\eta/D)g-g'\) in \(W\). Then \(Cy=g\), and
+\[
+ \Re\langle Cy,y\rangle=(\eta/D)\|Cy\|^2.
+\]
+By the accretivity calculation this means that
+\(v=(\eta+iX)^{-1}A^{1/2}y\) satisfies
+\(\langle(DI-A)v,v\rangle=0\). Thus \(Av=Dv\) and
+\(g=A^{1/2}v=\sqrt D\,v\). By density \(A=D I\) on \(W\).
+Substitution in the resolvent equation now gives
+\(-iXg=Dg'\) on these compactly supported functions.
+In particular \(Ax=Dx\), so
+\[
+ D\Delta_D(\mu)=\|Au\|^2
+ \le\int\min\{D,d_\mu\}^2\,d\mu\le D\Delta_D(\mu).
+\]
+This proves the exclusion of intermediate deficits.
+
+\emph{The free evolution on this space.}
+For \(w\in W\) and real \(t\), the projection of \(e^{-itX}w\)
+onto \(W\) agrees with \(w(r+Dt)\) wherever \(0<r+Dt<n\).
+To see this, move the group to a smooth test function supported
+strictly in the overlap. Its translate stays inside the interval
+at all intermediate times and solves the group equation there.
+No boundary condition on \(X\) has been imposed.
+
+Differentiate the squared norm bound \eqref{e18} at real \(z=0+\)
+and translate the initial vector by the free group. On increasing
+the integration intervals to the whole line this gives
+\[
+ \int_{\R}\|A^{1/2} e^{-itX}w\|^2\,dt\le n\|w\|^2 .
+\]
+Since \(A\ge D\,\operatorname{proj}_W\), the known part of the
+projection already contributes
+\(D\int_0^n\int_{\R}|w(r+Dt)|^2\,dt\,dr=n\|w\|^2\)
+using zero extension. The rest of the projection must vanish,
+first almost everywhere in time and then everywhere by continuity.
+
+Thus the spectral law of \(x\) is that of a translated interval
+cosine on the line, rescaled to length \(l\). Indeed its group
+coefficient is the autocorrelation of that zero-extended cosine,
+which is real and even. Equality in Cauchy--Schwarz makes \(u\)
+proportional to \((\eta^2+X^2)^{-1}x\), since \(Ax=Dx\).
+On the line the same resolvent multiplier
+\((\eta^2+\xi^2)^{-1}\) takes the Fourier transform of the interval
+cosine to a multiple of \(\widehat f\), by the differential equation
+in Section~\ref{s6.3}. This proves the asserted law for \(u\).
+Finally the laws of \(X_h\) are tight by the residual bound. Starting
+with any weakly convergent subsequence, Section~\ref{s6.1} identifies
+its limiting characteristic function with that of \(u\). This proves
+the claim for the whole realizing sequence. The second moments
+converge as well, by lower semicontinuity and the matching upper
+bound \(c^2/4\). In particular no fixed bounded window in \(X_h\)
+can support such a sequence, since the exponentially decaying
+profile has a Fourier transform analytic in a strip and positive at zero.
 
 \section{Widths and the entropy deficit}\label{s7}
 
@@ -1287,7 +1512,13 @@ For any \(\varepsilon>0\), the last inequality of \eqref{e1} gives
  c\le 2\varepsilon D_{\min}/n
  \quad\Longrightarrow\quad h_\mu\ge(1-\varepsilon)D_\mu.
 \]
-To compare with the explicit allowance of \cite[Theorem~9, (35)]{PW}, suppose
+For a given limit, the upper bounds on the deficit and the orbit
+mass also hold with the liminf along its realizing sequence. Simply
+restrict to a subsequence realizing that liminf. The spectral
+conclusion of Section~\ref{s6.4} then concerns that subsequence.
+
+To compare with the explicit allowance in the first release of
+\cite[Theorem~9, (35)]{PW}, suppose
 \(-b_0^2\le\operatorname{Sec}_g\le-a_0^2<0\).
 Choose \(L\ge1\) so that \(\|DG^t\|\le e^{Lt}\) for \(t\ge0\) in a fixed
 smooth metric on \(X\). In the notation of that paper put
@@ -1350,7 +1581,7 @@ distances to the moving center in this norm grow at logarithmic rate at most
 on the moving ball of radius \(h^\alpha e^{(\Lambda+4\varepsilon)t}\) has nonnegative material
 derivative. Its symbols and the material derivatives have spatial jets \(O_k(h^{-\alpha k})\) by
 cancellation of the center velocity. The fixed-chart commutator formula and scaled sharp
-G\aa{}rding inequality \cite{Zw} gives a lower bound \(-O(h^{1-2\alpha})\) for the derivative of
+G\aa{}rding inequality \cite{Zw} give a lower bound \(-O(h^{1-2\alpha})\) for the derivative of
 the moving expectation. In detail the first commutator term is the Hamilton derivative, the Weyl
 cubic error is \(O(h^{2-3\alpha})\), and lower order symbol terms cost \(O(h^{1-\alpha})\) or
 less. One can use a single fixed quantization patched near the compact orbit. Thus the
@@ -1381,8 +1612,9 @@ By Plancherel and integration by parts,
 The same Plancherel identity with a bounded positive test inside the expectation averages that
 observable against \(|f(s)|^2\) on the propagated states. Use positive contractions \(P_h\)
 testing successively smaller neighborhoods of \(\gamma\), with symbol one on smaller inner
-tubes. For example square a real cutoff quantization and divide by the larger of one and its
-norm. Shrink the tubes sufficiently slowly, by diagonalization of fixed tests, so
+tubes. For example square a real cutoff quantization and divide the
+square by the larger of one and the norm of the square. Shrink the
+tubes sufficiently slowly, by diagonalization of fixed tests, so
 \[
  \liminf\int\langle P_h v_h,v_h\rangle\,d\sigma_h\ge F(b).
 \]
@@ -1420,9 +1652,10 @@ on a fixed compact set outside any neighborhood of \(b^2\), the gap
 \(x\) we have \(L(x)-y\ge1\). Thus \(y\to F(b)\) in probability as well.
 
 Select a center for each \(h\) realizing these two limits and \(E\to1\). With the indicated
-change of \(h\) we have a genuine single normalized state of the required width. Every
-subsequential limit has orbit mass \(F(b)\). This selection deals with possible interference of
-long returns, without postulating orthogonality of separated packets.
+change of \(h\) we have a genuine single normalized state of the required
+width. Every subsequential limit has orbit mass \(F(b)\) and therefore
+equals \(F(b)m_\gamma+(1-F(b))\mL\) by Section~\ref{s6.3}.
+No orthogonality of packets after long returns is needed.
 
 At \(b=\pi\) take the Dirichlet cosine extended by zero in the same construction. Now \(\E
 y\to1\). In a set of probability tending to one with \(y\to1\) and \(E\to1\), some
@@ -1431,11 +1664,9 @@ on \emph{every} closed metric considered, including unequal exponents. The same 
 any larger allowance. At zero width outside the exceptional set one may take exact eigenstates.
 Throughout, width as an allowance means \(\limsup\le c\).
 
-On a surface \(D_\gamma=\Lambda\). By affineness and Ruelle, \(\Delta(\mu)\ge D_\gamma\mu(\gamma)\). Periodic measures can approach
-the maximal \(D_*\), by ergodic decomposition, recurrence and the Anosov closing lemma applied
-to a typical orbit of a maximizing component. Therefore the supremum of the absolute deficit is
-exactly the right side of \eqref{e1} in dimension two. This last supremum uses each fixed orbit
-separately and makes no attainment claim when a maximizing orbit is absent.
+In particular a surface orbit gives deficit exactly
+\(D_\gamma F(c/(2D_\gamma))\). We return to the supremum over
+all limits in Section~\ref{s8.4}.
 
 \subsection{A two-sided estimate for unequal exponents}\label{s8.3}
 
@@ -1453,15 +1684,246 @@ subsequence extraction as above. For \(x\ge b^2\) use \(y\le\min(1,\kappa\sqrt x
 b)x/b^2+o(1)\). The excluded energy centers have negligible probability. Integration proves
 \eqref{e20}. For small \(b\) take \(r=b/(2\kappa)\) to obtain \(M_\gamma(c)\ge
 b/(4\kappa)-O(b^2)\). In particular a positive width can carry a positive periodic component in
-every dimension in A. The exact intermediate curve for unequal exponents is left open.
+every dimension in A.
 
-In particular, if \(c_{\mathrm{full}}\) denotes the infimum allowance for
-a limit entirely supported on \(\gamma\), then
+\paragraph{A sharper lower bound.}
+For \(0<b<\pi\) and \(\kappa>1\) write \(U(x)=F(\kappa\sqrt{x})\).
+Choose \(k\in(0,\pi)\) with \(b_k<b\) so that the supporting
+line \(L_k(x)=(x+a^2)/(k^2+a^2)\) of \eqref{e19} satisfies
+\(L_k(b^2)=U(b^2)\). Such a \(k\) exists by continuity, since
+\(L_k(b^2)\to\infty\) as \(k\downarrow0\), while for \(b_k=b\)
+the line takes the strictly smaller value \(F(b)\).
+Let \(x_-\) be the first intersection of \(L_k\) and \(U\).
+Then
+\[
+ 0<x_-<b_k^2,\qquad M_\gamma(c)\ge L_k(x_-).
+\]
+Indeed \(L_k(0)>0\) and \(L_k(b_k^2)<U(b_k^2)\).
+The function \(U\) is concave by the supporting lines and the cap
+one, so \(L_k\ge U\) on \([b^2,\infty)\).
+For \(x\) in any fixed compact interval and \(|E-1|\le h^{1/4}\)
+we have \(y\le U(x)+o(1)\) by the same subsequence argument using
+\eqref{e2}, now with \(D_\gamma=n\Lambda/\kappa\). For large \(x\)
+use \(y\le1\). Use the center average with profile \(b_k\).
+If \(M_\gamma(c)<L_k(x_-)\), the line lies strictly above
+\(\min\{M_\gamma(c),U(x)\}\) on the entire compact interval
+\([0,b^2]\). This interval carries probability at least
+\(1-b_k^2/b^2>0\). The uniform bounds on good centers above
+then give \(\liminf\E(L_k(x)-y)>0\), contradicting
+\(\E L_k(x)=F(b_k)\le\liminf\E y\).
+The bound tends to \(F(b)\) as \(\kappa\downarrow1\) by strict contact.
+
+Even at an exceptional metric one can use the constant upper bound
+\(U=1\) for the high centers. Choose \(k=b\), so \(L_k(b^2)=1\)
+and \(b_k<b\) by \eqref{e19}. The same argument on \([0,b^2]\)
+using only the definition of the supremum gives
+\[
+ M_\gamma(c)\ge L_b(0)=\sin^2(b/2)
+\]
+with the supremum now taken at that metric. This also holds at
+\(b=\pi\) by the endpoint construction.
+
+\paragraph{A linear lower bound at every metric.}
+The last bound is quadratic near zero. One can do better there
+without any cancellation hypothesis. For \(b>0\) let \(k=k(b)\)
+be the unique root in \((0,\pi)\) of \(k\tan(k/2)=b\), and put
+\[
+ q(b)=\sin^2(k/2)=\frac{b^2}{b^2+k^2}.
+\]
+Then \(M_\gamma(c)\ge q(b)=b/2+O(b^2)\). At a maximizing center the Poisson filter controls both the
+residual of the filtered state and its overlap with the original one.
+
+First let \(Z\) be self-adjoint, \(w\) a unit vector and \(\rho\)
+its spectral probability. Write \(g_b(t)=b^2/(b^2+t^2)\).
+Choose \(s\) maximizing the first of the two integrals
+\[
+ Q=\int g_b(x-s)\,d\rho(x),\qquad
+ R=\int g_b(x-s)^2\,d\rho(x).
+\]
+The maximum exists
+by continuity and decay. As \(b\) increases the maximum of \(Q/b\)
+is nonincreasing, by the convolution semigroup property of the
+probability densities \(g_b/(\pi b)\) (their characteristic
+functions are \(e^{-b|t|}\)). Differentiating to the right at the
+fixed maximizing center gives \((Q-2R)/b^2\le0\).
+Consequently \(v=g_b(Z-s)w/\sqrt R\) satisfies
+\[
+ \|(Z-s)v\|^2=b^2(Q-R)/R\le b^2,\qquad
+ |\langle v,w\rangle|^2=Q^2/R\ge Q .
+\]
+
+It remains to find a unit vector concentrated on the orbit with a
+large Poisson integral. In Section~\ref{s8.2} use a profile
+\(\sqrt\Lambda\,f(\Lambda t)\) with
+\(f\in C_c^\infty(-1/2,1/2)\), \(\|f\|_2=1\). Write \(w_E\)
+for the normalized output, \(Z_E=\ell(H-E)/(2h\Lambda)\).
+Under the same probability on centers, spectral calculus gives
+\[
+ \E\langle g_b(Z_E)w_E,w_E\rangle
+ =\int_\R g_b(\xi)|\widehat f(\xi)|^2\,d\xi .
+\]
+Indeed each spectral value contributes the same integral by a
+change of center. The right side has supremum \(q(b)\), since on
+the unit interval the kernel is \((b/2)e^{-b|t-t'|}\).
+Its top eigenfunction is the interior cosine of \eqref{e19} with
+\(a=b\), and smooth interior profiles are dense in \(L^2\).
+
+Fix \(0<\epsilon<q(b)/4\) and choose such a profile within
+\(\epsilon\) of the supremum. The event that the integrand on
+the left exceeds \(q(b)-2\epsilon\) has probability at least
+\(\epsilon\), since it is bounded by one. The mean of
+\(\|Z_E w_E\|^2\) is \(\|f'\|_2^2\). We can thus select centers
+with this norm bounded at fixed profile and error, with \(E\to1\)
+and \(\langle P_h w_E,w_E\rangle\to1\). The latter two conditions
+hold in probability by Section~\ref{s8.2}, since the whole time
+profile lies in the tracking interval.
+
+Apply the filter just proved with \(Z=Z_E\) and \(w=w_E\).
+The maximizing \(s\) stays bounded by the second moment bound and
+the positive lower bound on \(Q\). Recenter at
+\(E'=E+2h\Lambda s/\ell\), using \(h/\sqrt{E'}\) as wavelength.
+The resulting allowance is at most \(2\Lambda b=c\).
+Since \(\|(I-P_h)w_E\|\to0\) and \(0\le P_h\le I\), the
+Cauchy--Schwarz inequality gives
+\(\langle P_h v,v\rangle\ge|\langle v,w_E\rangle|^2-o(1)\).
+The limiting orbit mass is therefore at least \(q(b)-2\epsilon\).
+Let \(\epsilon\) decrease to zero. Combining the two fixed-metric
+bounds gives \(M_\gamma(c)\ge\Psi(b)\), where
+\[
+ \Psi(b)=\max\{q(b),\sin^2(\min\{b,\pi\}/2)\},\qquad \Psi(0)=0 .
+\]
+Here \(q(0)=0\) by continuity, and the two terms cross at \(b=\pi/2\).
+
+For the prevalent metrics the infimum allowance \(c_{\mathrm{full}}\)
+for an orbit limit still satisfies
 \[
  2\pi D_\gamma/n\ \le c_{\mathrm{full}}\le\ 2\pi\Lambda .
 \]
-This distinction also explains why the assertion about the supremum of
-the absolute deficit in D is restricted to surfaces.
+The exact intermediate mass for unequal exponents is not determined here.
+
+\subsection{Prescribing an invariant component}\label{s8.4}
+
+For a flow-invariant probability \(\nu\), let \(M_\nu(c)\) denote
+the supremum of \(m\in[0,1]\) such that a limit at allowance \(c\)
+dominates \(m\nu\) as a measure. Put \(p_D=F(nc/(2D))\) for \(D>0\).
+
+\begin{theorem}\label{components}
+Fix a metric in A outside the exceptional set. Suppose periodic
+probabilities \(m_{\gamma_j}\) tend weakly to \(\nu\) and their largest
+positive exponents tend to \(D_\nu/n\). Then at every allowance \(c\)
+one can realize the limit
+\[
+ p_{D_\nu}\nu+(1-p_{D_\nu})\mL .
+\]
+Such approximation holds in particular if the positive exponents
+coincide at \(\nu\)-almost every point. If in addition to the
+approximation hypothesis \(h_\nu=0\) and the sum of the positive
+exponents is constant almost everywhere, then \(M_\nu(c)=p_{D_\nu}\),
+and the displayed measure is the only maximizing limit.
+
+On surfaces the approximation hypothesis is automatic. The supremum of
+\(\Delta(\mu)\) on surfaces is \(D_*p_{D_*}\).
+For \(c>0\) the surface limits attaining it are exactly
+\[
+ p_{D_*}\nu+(1-p_{D_*})\mL,\qquad h_\nu=0,\quad D_\nu=D_* .
+\]
+This description allows an empty set of maximizers.
+
+Finally, on \emph{every} closed Anosov metric, in any dimension,
+let \(\bar\Lambda_\nu\) be the integral of the largest positive
+exponent. Then
+\[
+ M_\nu(c)\ \ge\ \Psi\left(\frac{c}{2\bar\Lambda_\nu}\right).
+\]
+In particular \(\nu\) itself occurs at \(c=2\pi\bar\Lambda_\nu\),
+and all invariant probabilities occur for \(c\ge2\pi D_*\).
+\end{theorem}
+\begin{proof}
+By transitivity and the periodic approximation theorem of Sigmund
+\cite{Sig}, one can always choose \(m_{\gamma_j}\to\nu\). Then
+\(D_{\gamma_j}\to D_\nu>0\) by continuity of \(J_1\).
+The integrated largest exponent is upper semicontinuous, since by
+subadditivity it is the infimum over positive integers \(q\) of
+\[
+ q^{-1}\int\log\|DG^q|_{E^u}\|\,d\nu .
+\]
+It is at least \(D_\nu/n\). When the exponents coincide pointwise
+almost everywhere the two bounds thus force the required convergence.
+
+This also proves the last assertion without any prevalence
+hypothesis. Along a subsequence the largest orbit exponents tend
+to some \(\lambda\in[D_\nu/n,\bar\Lambda_\nu]\). For \(c>0\) use
+the fixed-metric bound of Section~\ref{s8.3} and the full orbit
+construction above threshold. Choose limits within \(1/j\) of
+maximal orbit mass and pass to a weak limit of these probabilities.
+Domination passes to the limit by testing against nonnegative
+continuous functions. Since \(\Psi\) is continuous and nondecreasing, the resulting
+measure dominates the claimed
+multiple of \(\nu\), even with \(\lambda\) in place of
+\(\bar\Lambda_\nu\), and is realizable by the diagonal choice below.
+Use \(\bar\Lambda_\nu\le D_\nu\le D_*\) for the uniform statement.
+At zero the lower bound is trivial and eigenstates supply limits.
+
+We recall why entropy is upper semicontinuous here. A sufficiently
+fine finite partition computes the entropy of \(G^1\). Indeed tracks
+with one common name of length \(T\) stay close also between sampling
+times. Lift them near one reference lift by the short joins of
+Section~\ref{s5.1}. Binning the two base endpoints at scale \(\delta\)
+in balls of bounded radius costs \(O_\delta(1)\) in entropy, independently
+of \(T\). Within bins the tracks are \(O(\delta)\)-close by the
+endpoint estimate there. For any second finite partition take disjoint
+compact cores missing mass at most \(\tau<1/2\), and take the bins
+small enough to separate distinct cores. Given the first name and bins,
+it suffices to record the times outside the cores and the second
+letters there. By invariance and subadditivity this costs at most
+\(T(H_2(\tau)+\tau\log N)\) in entropy for \(N\) letters, where \(H_2\)
+is binary entropy. Let \(T\to\infty\), then \(\tau\downarrow0\).
+Taking the fine partition with null boundary for the limiting measure
+and using the infimum formula for its entropy gives upper semicontinuity.
+
+Now assume the stated approximation. We have
+\(M_{\gamma_j}(c)\to p_{D_\nu}\). For \(0<nc/(2D_\nu)<\pi\) this
+follows from Sections~\ref{s8.2}--\ref{s8.3} as \(\kappa_j\to1\).
+Indeed the supporting parameters on the unequal subsequence stay
+away from zero and \(\pi\), and any limiting line must touch at
+\((nc/(2D_\nu))^2\). By strict contact the first intersections
+also converge to that abscissa. At or above the threshold take
+smaller allowances tending to it. At zero use A.
+
+Choose limits with orbit masses within \(1/j\) of the suprema.
+If the remaining mass has positive limit, its normalized deficit
+tends to zero by Section~\ref{s6.3}. By compactness, upper
+semicontinuity of entropy and rigidity, the normalized remainder
+converges to \(\mL\). This proves convergence to the claimed mixture
+also when the remaining mass vanishes. Take a diagonal sequence
+with \(h<1/j\), scaled residual at most \(c+1/j\) and error at most
+\(1/j\) on the first \(j\) tests of a countable determining family.
+No uniform tracking time over the approximating orbits is needed.
+
+The capped functional is affine on invariant probabilities by
+uniqueness of ergodic decomposition for \(G^1\).
+When \(h_\nu=0\) and the sum of exponents on \(E^u\) is constant,
+\(d_\nu=D_\nu\) almost everywhere. If \(\mu\ge m\nu\), write
+the difference as \((1-m)\nu'\) for \(m<1\). Then
+\[
+ mD_\nu+(1-m)\Delta_{D_\nu}(\nu')\le D_\nu p_{D_\nu}.
+\]
+The case \(m=1\) has no second term. As for an orbit, equality at
+\(m=p_{D_\nu}\) forces any remaining probability to be Liouville.
+
+On a surface, to approach the deficit bound take periodic probabilities approaching
+any maximizing probability for the continuous integral \(D_\nu\),
+and use the deficits computed in Section~\ref{s8.2}.
+If \(0<c<2\pi D_*\), equality requires \(d_\mu\in\{0,D_*\}\)
+almost surely by Section~\ref{s6.4}. The components of value \(D_*\)
+have both zero entropy and expansion \(D_*\), and carry mass \(p_{D_*}\).
+The two groups of time-one components give flow-invariant submeasures,
+since each fixed flow translation preserves the values and permutes
+the components modulo null sets. The zero-deficit group thus gives
+a multiple of \(\mL\). For \(c\ge2\pi D_*\), equality means directly
+\(D_\mu=D_*\) and \(h_\mu=0\). The converse follows in both cases
+from the construction and affineness of entropy.
+\end{proof}
 
 \section{Escape and realization of every fraction}\label{s9}
 
@@ -1524,19 +1986,61 @@ Consequently at least \(c_2 h^{-d}\) eigenfunctions lie in \([\varepsilon_0^2 h^
 for a fixed small \(\varepsilon_0>0\), since \(d\ge2\). Their average spatial masses are tight
 by \eqref{e21}, first choosing \(\delta\) small and then \(R\) large.
 
-A tight sequence of individual members follows by choosing levels \(R_k\) with average tails
-\(\le 2^{-3k-2}\) eventually and, for a slowly increasing number of levels, excluding members
-with any tail \(>2^{-k}\) by Markov's inequality. Cut these functions off by one below \(L/3\)
-and zero above \(2L/3\), with first derivative \(O(1/L)\) and Laplacian \(O(1/L)\) by the depth
-Hessian bound. Norms tend to one, and at their own wavelengths \(\tilde h\asymp h\) the residual
-is \(O(h/L)\) by the product rule and Dirichlet energy identity. This gives tight zero-width
-sequences. Outside the exceptional set their limits are \(\mL\).
+We show that for \emph{each} metric the family contains a sequence
+with Liouville limit. We include the selection argument because
+tightness alone would only suffice outside the exceptional set.
+
+Write \(\psi_i\) for the band eigenfunctions, extended by zero,
+and \(h_i\in[h,h/\varepsilon_0]\) for their own wavelengths.
+Cut them off by a common function \(0\le\theta_L\le1\) equal to one
+below \(L/3\), zero above \(2L/3\), with gradient and Laplacian
+\(O(1/L)\) by the depth Hessian bound. A \(C^2\) cutoff suffices.
+The vectors \(w_i=\theta_L\psi_i\) have norm at most one with
+mean squared norm tending to one by tightness. Their residuals
+at \(h_i\) are uniformly \(O(h/L)\) by the product rule and
+Dirichlet energy identity.
+
+Regard the expectations of \(w_i\) at \(h_i\) on a countable
+determining family of compact tests as a random vector with the
+uniform law on the band. Pass to any subsequential limiting law
+in the product of the compact coordinate discs. It is supported on
+invariant subprobabilities on \(X\), since every accumulation
+point of individual vectors has this property. Its barycenter
+\(\bar\mu\) has mass one by tightness and the mean norm estimate.
+Here compact base tests can be localized to the unit shell by the
+residual estimate and local ellipticity. In particular almost every
+measure in this law is a probability.
+
+For a smooth compact test \(a\) on \(X\), extend it homogeneously
+in direction and multiply by a fixed radial cutoff equal to one on
+\(\varepsilon_0\le|\xi|\le1\), supported away from zero.
+Quantize this extension as \(A_h\) at the \emph{common} scale \(h\).
+The expectation of \(A_h^*A_h\) on \(w_i\) differs from that of
+\(|a|^2\) at \(h_i\) by \(o(1)\) uniformly. Indeed in the latter
+coordinates its symbol on the unit shell is evaluated at radius
+\(h/h_i\), and the ratios lie in a compact interval.
+For band size \(N\), Bessel's inequality gives
+\[
+ \frac1N\sum_i\|A_h w_i\|^2
+ \le \frac{\|A_h\theta_L\|_{\rm HS}^2}{N}
+ \le \frac{\|A_h\|_{\rm HS}^2}{N}.
+\]
+By the local Hilbert--Schmidt formula,
+\((2\pi h)^d\|A_h\|_{\rm HS}^2\) tends to the phase volume integral
+of the squared extension, a fixed multiple of \(\int|a|^2\,d\mL\)
+by polar coordinates, independent of its base support.
+Thus \(\bar\mu\le C\mL\). Ergodicity of \(\mL\) from
+Section~\ref{s5.3} gives \(\bar\mu=\mL\), and extremality forces
+the limiting law to be the point mass there. Selecting individual
+vectors with norms tending to one and normalizing proves the claim.
 
 \paragraph{Intermediate masses.}
-Take the escaping states at these same wavelengths beyond the truncation and combine with
-coefficients \(\sqrt{\alpha},\sqrt{1-\alpha}\). Disjoint supports and compact observable testing
-give \eqref{e3} with the prescribed fraction. Thus even restricting to nonzero vague limits
-cannot force total mass one.
+At those same wavelengths take escaping states beyond the truncation.
+Combine the tight and escaping states with coefficients
+\(\sqrt{\alpha},\sqrt{1-\alpha}\), respectively. Disjoint supports
+and compact observable testing give \eqref{e3} with the prescribed
+fraction at every admissible metric. Thus a nonzero vague limit need
+not have total mass one.
 
 The construction uses quasimodes. It gives no example of escaping exact
 \(L^2\) eigenfunctions and makes no assertion about Eisenstein series.
@@ -1574,14 +2078,31 @@ transitions admit classical expansions to arbitrary order.
 its time-one map is a scalar classical graph Fourier integral operator for \(\Phi_f^1\) with
 unit principal modulus in half-density normalization. The phase is the Hamilton action with
 chart primitive corrections (an overall constant common to the step is immaterial). Fixed-chart
-symbols, phases and fixed-order estimates are smooth locally in the parameter with bounded fixed
-jets on compact families. We use ordinary fixed-time calculus, including \(O(h^\infty)\)
-operator remainders off the graph. The observable quantizations can be chosen with the same
-parameter regularity.
-\item The normalized states are microlocalized to \(p_f=1\), have probability
-limits there, and \(\|(P_h-1)u_h\|=o(h/\ell)\). The fixed-time Egorov property gives invariance
-under the full flow. The proof only needs this invariance and \(\sup_{k\le
-K\ell}\|(U_h(1)^k-I)u_h\|=o(1)\) for each \(K\), with the same localization.
+phases and all coefficients in the classical expansions are smooth
+locally in the parameter, with uniformly bounded fixed-order
+spatial and parameter jets on compact families. At any fixed order
+the bounds use only finitely many seminorms of the parameter directions.
+The coefficients of the powers of \(h\) are independent of \(h\).
+We use fixed-time calculus with uniform
+\(O(h^\infty)\) operator remainders, including at the output of
+each step. Explicitly, for an interior microlocal cutoff \(C_h\) and a
+buffered cutoff \(D_h\) equal to the identity to all orders near the
+image of its microsupport, we require
+\(\|(I-D_h)U_h(1)C_h\|=O(h^\infty)\) in the full Hilbert space.
+The observable quantizations have the same parameter regularity and
+the usual order-zero seminorm bounds.
+\item The normalized states are microlocalized to \(p_f=1\), have
+probability limits there, and satisfy \(\|(P_h-1)u_h\|=o(h/\ell)\).
+Assume Egorov's formula for every fixed real time on the annulus,
+or directly assume full-flow invariance of the limits.
+In fact the spectral theorem gives
+\[
+ \|(U_h(1)^k-I)u_h\|\le (k/h)\|(P_h-1)u_h\|=o(1)
+ \qquad (0\le k\le K\ell)
+\]
+for integral \(k\) and fixed \(K\). Only this estimate, localization
+and full-flow invariance enter the proof. Integer iterates alone
+cannot detect shifts of the generator by \(2\pi h\).
 
 \end{enumerate}
 
@@ -1644,7 +2165,8 @@ buffered charts, by the contraction proof of the implicit function theorem using
 just bounded and bounded second derivatives of the single-step map.
 
 We verify uniqueness on a fixed small orbit tube, including neutral directions. For two
-trajectories close at every integer time, remove the constant radial ratio to equate energies.
+trajectories close at every integer time, dilate the second by
+\(E/E'\) to equate their energies \(E,E'\).
 At each node write the second unit trajectory as a time shift \(t_i\) of a nearby point obtained
 by a transverse displacement \(w_i\in E^s_i\oplus E^u_i\) from the first. Use smooth local
 exponential charts on the shell and the flow direction for this decomposition at each center.
@@ -1658,7 +2180,9 @@ and backward unstable geometric series gives
 \(\sum|w_i|\le C(|w_0^s|+|w_N^u|)+C\sum |w_i|^2\).
 Absorb the last term for a small tube.
 
-The time variation is bounded by \(C\sum |w_i|^2\). Let \(r'\) be the log radial ratio. Equal
+The time variation is bounded by \(C\sum |w_i|^2\). Put \(r'=\log(E'/E)\).
+This is constant along the pair, unlike the ratio of their original
+cone coordinates at distinct base points. Equal
 initial momenta imply
 \(|w_0^s|+|r'|\le C\delta(|w_0|+|t_0|+|r'|)\),
 and equal final positions imply
@@ -1672,7 +2196,9 @@ foliation to a global configuration space was used.
 \subsection{Weighted products in local coordinates}\label{s10.3}
 
 Fix \(T\in\mathbb N\), put \(N=T\lfloor Kj/T\rfloor\), and insert \(Q(\zeta)=I+\Op(e^{\zeta B}-1)\)
-before steps \(0,T,2T,\ldots,N-T\), with \(B\) a real smooth compact symbol in the annulus. Put
+before steps \(0,T,2T,\ldots,N-T\), with \(B\) a real smooth compact symbol in the annulus.
+Use the complex-linear extension of the real symbol quantization,
+so \(Q\) is entire. Put
 \(V(\zeta)=U_h(1)^T Q(\zeta)\). Take a compact chart synthesis on the input, denoted \(R_b\),
 with microsupport in a smaller band, and chart analysis \(L_c\) at the output. Choose a finite
 partition \(\sum_a R_a L_a=I\) microlocally on the band with principal factors \(\chi_a\ge0,\
@@ -1782,18 +2308,28 @@ is
  -\int_0^N \partial_v p_f(z_s)\,ds .
 \]
 The endpoint terms cancel by fixed output position and the incoming plane-wave primitive at
-fixed momentum. In our annulus \(\partial_v p_f\) has one sign and modulus comparable on the
-bump core to \(\delta_j\), up to the fixed scaling. All active branches over the row are
+fixed momentum. Any common step phase is factored out before taking
+moments. In our annulus \(\partial_v p_f\) has one sign and modulus
+comparable on the bump core to \(\delta_j\), up to the fixed scaling.
+All active branches over the row are
 obtained by continuation of the buffered reference branches. Indeed \eqref{e22} gives a uniform
 inverse-polynomial continuation radius at the reference and also at every active branch in the
 row, and the row diameter in each needed seminorm is smaller than any inverse polynomial. Use
 the reverse continuation to include branches entering the support. The change at all nodes and
 intermediate times obeys \eqref{e10}.
 
-To index without duplications use the reference trajectories with endpoints in slightly enlarged
-patches and energy band, identifying coincident solutions. The uniqueness on a fixed tube shows
-that continuation and inverse continuation agree on all active branches. Smooth inactive cutoffs
-contribute zero.
+Use three nested sets of endpoint patches and energy bands with
+fixed margins, all inside the charts of Section~\ref{s10.2}. Index
+by distinct reference solutions in the middle sets, identifying
+coincident solutions. The inner sets contain all active supports.
+Reversing continuation takes each active solution to the middle
+sets, and continuing any such reference solution stays in the outer
+sets. The fixed-tube uniqueness makes the two continuations inverse
+on their common range. Inactive smooth cutoffs contribute zero.
+Thus up to the weight comparison below, the middle reference sum
+controls the active sum for the entire row and is itself bounded
+by the outer sum at each row point. Use the outer sets for the
+buffered paths in \(E_j\) and the entropy estimate below.
 
 For the second moment a separated pair of \emph{phase-space traces on \(Y\)} has \eqref{e11} by
 this action derivative. For a covered trace, every block start is itself close to the comparison
@@ -1871,13 +2407,14 @@ and uniform on \([0,1]\), the sum
 to one at a prescribed parameter is precisely what is missing for the
 unrestricted metric problem.
 
-Two other distinctions are important. In a cusp the retained probability
-is determined, whereas the mass of that probability before normalization
-is free for quasimodes. On a closed surface the optimal orbit mass
-determines the extremal value of the absolute entropy deficit after taking
-a supremum over orbits. The argument does not specify the remaining
-component of the measure for each prescribed scar, or give a sharp
-relative deficit at an arbitrary variable metric.
+In a cusp every fraction of Liouville probability can be retained at
+any admissible metric. Prevalence enters when excluding other retained
+laws. On a prevalent closed Anosov surface an optimal periodic scar determines
+its entire limiting measure. At positive widths below full localization it
+also fixes the spectral law at logarithmic resolution. The absolute
+entropy deficit has the sharp supremum in Theorem~\ref{components}.
+The relative deficit at a variable metric is a different optimization
+because its denominator depends on the limiting measure.
 
 \paragraph{Finite checks.}
 The accompanying program tests Jacobi matrices with changing curvature,
@@ -1885,10 +2422,13 @@ Wronskian reversal, horospherical weights and the radial conjugation
 formula. It checks finite instances of the two entropy chain orders in
 Lemma~\ref{covered}, conditional probabilities for overlapping windows
 and the weighted pair inequality. For the sharp bound it tests a discrete
-shift isometry, quadrature for the Green kernel, supporting lines in
-\eqref{e19} and a finite Fourier analogue of spectral-center averaging.
-These finite calculations do not certify the propagation remainders,
-the probabilistic estimates, the limiting arguments or Theorem~\ref{main}.
+analogue of the translation isometry, quadrature for the Green kernel,
+supporting lines in \eqref{e19}, the Fourier identity for the
+extremal profile, the intersections and Poisson filter in
+Section~\ref{s8.3} and a finite Fourier analogue of
+spectral-center averaging. These finite calculations do not certify
+the propagation remainders, the probabilistic estimates, the limiting
+arguments or the theorems.
 
 \section*{Author contributions and use of AI}
 Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
@@ -1912,6 +2452,10 @@ Springer, Dordrecht, 2009, 1--22.
 \doi{10.5802/aif.2340}{Half-delocalization of eigenfunctions for the Laplacian on an Anosov manifold},
 \emph{Ann. Inst. Fourier (Grenoble)} \textbf{57} (2007), no.~7, 2465--2523.
 
+\bibitem[Ano]{Ano} D.~V.~Anosov,
+\href{https://www.mathnet.ru/eng/tm2232}{On geodesic flows satisfying condition (U)},
+\emph{Proc. Steklov Inst. Math.} \textbf{167} (1986), 1--22.
+
 \bibitem[Bo]{Bow} B.~H.~Bowditch,
 \doi{10.1215/S0012-7094-95-07709-6}{Geometrical finiteness with variable negative curvature},
 \emph{Duke Math. J.} \textbf{77} (1995), no.~1, 229--274.
@@ -1923,6 +2467,10 @@ Springer, Dordrecht, 2009, 1--22.
 \bibitem[Br]{Brooks} S.~Brooks,
 \doi{10.1093/imrn/rnv050}{Logarithmic-scale quasimodes that do not equidistribute},
 \emph{Int. Math. Res. Not. IMRN} (2015), no.~22, 11934--11960.
+
+\bibitem[CD]{CD} A.~Cohen,
+\href{https://calendar.math.yale.edu/event/improved-entropy-bound-compact-hyperbolic-surfaces}{An improved entropy bound for compact hyperbolic surfaces},
+Yale mathematics colloquium, December 7, 2026. Announcement of joint work with S.~Dyatlov.
 
 \bibitem[DJ]{DJ} S.~Dyatlov and L.~Jin,
 \doi{10.4310/ACTA.2018.v220.n2.a3}{Semiclassical measures on hyperbolic surfaces have full support},
@@ -1936,9 +2484,17 @@ Springer, Dordrecht, 2009, 1--22.
 \doi{10.2307/1971104}{Lattices in spaces of nonpositive curvature},
 \emph{Ann. of Math.} (2) \textbf{111} (1980), no.~3, 435--476.
 
+\bibitem[E]{Esw} S.~Eswarathasan,
+\doi{10.1007/s00220-025-05467-3}{Entropy of logarithmic modes},
+\emph{Comm. Math. Phys.} \textbf{406} (2025), no.~12, Paper No.~294.
+
 \bibitem[EN]{EN} S.~Eswarathasan and S.~Nonnenmacher,
 \doi{10.5802/aif.3137}{Strong scarring of logarithmic quasimodes},
 \emph{Ann. Inst. Fourier (Grenoble)} \textbf{67} (2017), no.~6, 2307--2347.
+
+\bibitem[ES]{ES} S.~Eswarathasan and L.~Silberman,
+\doi{10.1088/1361-6544/aa92e3}{Scarring of quasimodes on hyperbolic manifolds},
+\emph{Nonlinearity} \textbf{31} (2018), no.~1, 1--29.
 
 \bibitem[H1]{HorI} L.~H\"ormander,
 \doi{10.1007/978-3-642-61497-2}{\emph{The Analysis of Linear Partial Differential Operators I. Distribution Theory and Fourier Analysis}},
@@ -1968,9 +2524,17 @@ Progress in Mathematics \textbf{180}, Birkh\"auser, Boston, 1999.
 \doi{10.24033/ast.975}{\emph{Equilibrium states in negative curvature}},
 Ast\'erisque \textbf{373}, Soci\'et\'e Math\'ematique de France, Paris, 2015.
 
-\bibitem[PW]{PW} Q.~Peng and P.~Wu,
+\bibitem[PW1]{Half} Q.~Peng and P.~Wu,
+\emph{The half-Ruelle entropy bound on closed Anosov manifolds},
+Zenodo (2026), \doi{10.5281/zenodo.25690664}{doi:10.5281/zenodo.25690664}.
+
+\bibitem[PW2]{PW} Q.~Peng and P.~Wu,
 \emph{Full Ruelle entropy and prevalent quantum unique ergodicity in negative curvature},
 Zenodo (2026), \doi{10.5281/zenodo.25721601}{doi:10.5281/zenodo.25721601}.
+
+\bibitem[PW3]{Cusp} Q.~Peng and P.~Wu,
+\href{https://github.com/zxcipo753/prevalent-full-ruelle-entropy-finite-volume-cusped-manifolds/releases/tag/v1.0.0}{\emph{Half and prevalent full Ruelle entropy for surviving mass on finite-volume cusped negatively curved manifolds}},
+preprint (2026).
 
 \bibitem[Ri]{Riv} G.~Rivi\`ere,
 \doi{10.1215/00127094-2010-056}{Entropy of semiclassical measures in dimension 2},
@@ -1988,6 +2552,10 @@ Zenodo (2026), \doi{10.5281/zenodo.25721601}{doi:10.5281/zenodo.25721601}.
 \doi{10.1017/CBO9780511549762}{\emph{Aspects of Sobolev-Type Inequalities}},
 London Mathematical Society Lecture Note Series \textbf{289},
 Cambridge University Press, Cambridge, 2001.
+
+\bibitem[Si]{Sig} K.~Sigmund,
+\doi{10.2307/2373591}{On the space of invariant measures for hyperbolic flows},
+\emph{Amer. J. Math.} \textbf{94} (1972), no.~1, 31--37.
 
 \bibitem[WP]{WP} P.~Wu and Q.~Peng,
 \emph{Logarithmic quasimodes and zero-entropy limits in negative curvature},

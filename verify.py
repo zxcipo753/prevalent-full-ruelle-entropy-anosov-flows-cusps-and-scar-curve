@@ -326,6 +326,98 @@ def curve():
             check("unequal exponents", 0 < lower <= concentration(kappa*b))
 
 
+def extremizers_and_intersections():
+    # The common Fourier normalization cancels. Include removable singularities.
+    def half_sinc(t):
+        return math.sin(t/2)/t if t else .5
+
+    def bisect(lo, hi, positive):
+        for _ in range(64):
+            mid = (lo+hi)/2
+            if positive(mid):
+                lo = mid
+            else:
+                hi = mid
+        return (lo+hi)/2
+
+    for k in (.07, .5, 1.3, 2.4, 3.08):
+        a, _, _ = profile(k)
+        for xi in (0., k, -k, .08, -.4, 3., -12., 42.):
+            inside = half_sinc(xi-k) + half_sinc(xi+k)
+            outside = (2*math.cos(k/2)*(a*math.cos(xi/2)-xi*math.sin(xi/2))
+                       / (a*a+xi*xi))
+            close("profile Fourier equation", (xi*xi+a*a)*(inside+outside),
+                  (k*k+a*a)*inside)
+
+    for b in (.02, .16, .5, 1., 2., 2.9):
+        a = profile(b)[0]
+        close("fixed metric lower bound", a*a/(b*b+a*a), math.sin(b/2)**2)
+        end = bisect(b, math.pi, lambda t: profile(t)[1] < b*b)
+        for kappa in (1.000001, 1.1, 1.5, 2., 5.):
+            def upper(x):
+                return concentration(kappa*math.sqrt(x))
+
+            target = upper(b*b)
+
+            def above(t):
+                a = profile(t)[0]
+                return (b*b+a*a)/(t*t+a*a) > target
+
+            k = bisect(b, end, above)
+            a, contact, mass = profile(k)
+
+            def line(x):
+                return (x+a*a)/(k*k+a*a)
+
+            close("right intersection", line(b*b), target)
+            check("contact separation", 0 < contact < b*b and mass < upper(contact))
+            left = bisect(0., contact, lambda x: line(x) > upper(x))
+            close("left intersection", line(left), upper(left))
+            check("mass bracket", 0 < left < contact and 0 < line(left) < mass < target)
+            for scale in (1.01, 1.3, 2., 10., 100.):
+                x = scale*b*b
+                check("high center majorant", line(x) >= upper(x)-1e-12)
+
+
+def poisson_filter():
+    # For a symmetric pair at +/-d with 3d^2 <= b^2 the maximum is at 0:
+    # clearing positive denominators gives s^2 (s^2 + b^2 - 3d^2) >= 0.
+    for b in (.015, .08, .5, 1., math.pi/2, 2., 3., 8.):
+        lo, hi = 0., math.pi
+        for _ in range(70):
+            mid = (lo+hi)/2
+            if mid*math.tan(mid/2) < b:
+                lo = mid
+            else:
+                hi = mid
+        k = (lo+hi)/2
+        q = b*b/(b*b+k*k)
+        close("Poisson eigenvalue", q, math.sin(k/2)**2)
+        check("fixed metric comparison", q < concentration(b)+1e-12)
+        if b != math.pi/2:
+            check("lower bounds cross", (q > math.sin(min(b, math.pi)/2)**2)
+                  == (b < math.pi/2))
+        else:
+            close("lower bounds cross", q, .5)
+        spectrum = [(0., .10), (.24*b, .15), (-.24*b, .15),
+                    (.55*b, .30), (-.55*b, .30)]
+
+        def Q(t, s):
+            return sum(p*t*t/(t*t+(x-s)**2) for x,p in spectrum)
+
+        val = Q(b, 0.)
+        for j in range(-12, 13):
+            check("Poisson center", Q(b, b*j/4) <= val+1e-14)
+        weights = [(x, p/(1+(x/b)**2)**2) for x,p in spectrum]
+        R = sum(w for x,w in weights)
+        h = b*1e-5
+        diff = (Q(b+h, 0.)/(b+h) - Q(b-h, 0.)/(b-h))/(2*h)
+        close("Poisson derivative", b*b*diff, val-2*R, 5e-9)
+        cost = sum(x*x*w for x,w in weights)/R
+        close("filtered variance", cost, b*b*(val-R)/R)
+        check("filter overlap and cost", cost <= b*b and val <= val*val/R <= 1.)
+
+
 def spectral_centers():
     # Exact discrete Fourier comparison for profile and its spectral derivative.
     # Frequencies are periodic in this finite model, so center differences wrap.
@@ -367,6 +459,8 @@ def main():
     moments_and_coding()
     shift_compression()
     curve()
+    extremizers_and_intersections()
+    poisson_filter()
     spectral_centers()
     print("Finite checks only. No analytic theorem is certified.")
     for key in sorted(counts):
